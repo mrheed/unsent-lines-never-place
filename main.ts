@@ -1,0 +1,1 @@
+import{writeFileSync as w}from"node:fs";w("/output/entry.txt","Free make.fun bounty, closes 23:30 UTC: write one line, a blind judge ranks it, the top three split $2. Small pot, public rank. Unsent lines never place.")
